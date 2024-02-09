@@ -67,7 +67,7 @@ GNUSTEP_USER_CONFIG_FILE=.GNUstep.conf
 GNUSTEP_USER_DEFAULTS_DIR=GNUstep/Defaults
 ```
 
-In the meantime some other notable dirs for contributing are
+In the meantime some other notable dirs for contributing are:
 
 ```
 /System/Library/Desktop Pictures # Used for desktop wallpapers
