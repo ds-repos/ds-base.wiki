@@ -1,4 +1,4 @@
-Currently we are using the GNUstep layout with a change to make our prefix to /.
+Currently we are using the GNUstep layout with a change to make our prefix to /.  Our vars for USERS dir are currently incorrect, and will need to be updated to user.  We are also exploring the idea of a full mac layout.  
 
 ```
 # By default, we install into /usr/GNUstep, but this can be overridden
