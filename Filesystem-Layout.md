@@ -1,5 +1,6 @@
-Currently we are using the GNUstep layout with a change to make our prefix to "/".  Our vars for USERS dir are currently incorrect, and will need to be updated to user.  We are also exploring the idea of a full mac layout.  
+Currently we are using the GNUstep layout with a change to make our prefix to "/".  Our vars for USERS dir are currently incorrect, and will need to be updated to "/Users".  We are also exploring the idea of a full mac layout but the impact of that needs to be confirmed with building GNUstep applications.  We don't want the mac layout as is since it splats things into /usr/local/bin.    
 
+With our layout everything is installed to /Local, /System.  Only the configuration below is installed to /etc/gnustep.conf:
 ```
 # By default, we install into /usr/GNUstep, but this can be overridden
 # by using ./configure --prefix=xxx when configuring.
