@@ -1,9 +1,9 @@
-Currently we are using the GNUstep layout
+Currently we are using the GNUstep layout with a change to make our prefix to /.
 
 ```
 # By default, we install into /usr/GNUstep, but this can be overridden
 # by using ./configure --prefix=xxx when configuring.
-GNUSTEP_DEFAULT_PREFIX=/usr/GNUstep
+GNUSTEP_DEFAULT_PREFIX=/
 
 # These are only used by gnustep-base to implement the NSUserDirectory
 # API.  We never install anything in them.  They will be used as they
